@@ -1,0 +1,1 @@
+- [Generating Test Data Made Easy in Python](https://medium.com/django-unleashed/generating-test-data-made-easy-in-python-and-django-29d5a26d8238) published in [Django Unleashed](https://medium.com/django-unleashed) by [Nuno Bispo](https://medium.com/@nuno-bispo).
